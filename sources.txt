@@ -172,6 +172,7 @@ https://raw.githubusercontent.com/mxschll/jellyfin-harmonie/main/manifest.json |
 https://raw.githubusercontent.com/n00bcodr/jellyfin-plugins/main/10.10/manifest.json | https://github.com/n00bcodr/jellyfin-plugins
 https://raw.githubusercontent.com/n00bcodr/jellyfin-plugins/main/10.11/manifest.json | https://github.com/n00bcodr/jellyfin-plugins
 https://raw.githubusercontent.com/n00bcodr/jellyfin-plugins/main/12/manifest.json  | https://github.com/n00bcodr/jellyfin-plugins
+https://raw.githubusercontent.com/Nalsev/jellyfin-plugin-julekalender/main/manifest.json | https://github.com/Nalsev/jellyfin-plugin-julekalender
 https://raw.githubusercontent.com/Namo2/InPlayerEpisodePreview/master/manifest.json | https://github.com/Namo2/InPlayerEpisodePreview
 https://raw.githubusercontent.com/NekoShinobi/jellyfin-plugin-screenshot/main/manifest.json | https://github.com/NekoShinobi/jellyfin-plugin-screenshot
 https://raw.githubusercontent.com/neptunehub/audiomuse-ai-plugin/master/manifest.json | https://github.com/neptunehub/audiomuse-ai-plugin
