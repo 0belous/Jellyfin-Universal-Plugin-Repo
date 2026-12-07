@@ -86,7 +86,7 @@ https://raw.githubusercontent.com/EusthEnoptEron/jellyfin-plugin-animethemes/mai
 https://raw.githubusercontent.com/fdett/jellyfin-ignore/master/manifest.json | https://github.com/fdett/jellyfin-ignore
 https://raw.githubusercontent.com/Felitendo/jellyfin-plugin-lyrics/master/manifest.json | https://github.com/Felitendo/jellyfin-plugin-lyrics
 https://raw.githubusercontent.com/felixfoertsch/jellyfin-sponsorblock/main/manifest.json | https://github.com/felixfoertsch/jellyfin-sponsorblock
-https://raw.githubusercontent.com/FitimZulfiju/jellyfin-plugin-livefin/main/manifest.json | https://github.com/FitimZulfiju/jellyfin-plugin-livefin
+https://raw.githubusercontent.com/FitimZulfiju/jellyfin-plugin-jellylive/main/manifest.json | https://github.com/FitimZulfiju/jellyfin-plugin-jellylive
 https://raw.githubusercontent.com/FizzyMUC/jellyfin-oscars-plugin/main/manifest.json | https://github.com/FizzyMUC/jellyfin-oscars-plugin
 https://raw.githubusercontent.com/Fovty/HoverTrailer/master/manifest.json | https://github.com/Fovty/HoverTrailer
 https://raw.githubusercontent.com/foxtrotdev/jellyfin-plugin-audio-flags/main/manifest.json | https://github.com/foxtrotdev/jellyfin-plugin-audio-flags
