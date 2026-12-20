@@ -1,2 +1,6 @@
-- name: Issue Reminder
-  uses: agrc/reminder-action@v1.0.23
+jobs:
+  check-reminders:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Issue Reminder
+        uses: agrc/reminder-action@v1.0.23
