@@ -1,0 +1,16 @@
+name: Create Reminder
+
+on:
+  issue_comment:
+    types: [created]
+
+permissions:
+  issues: write
+  pull-requests: write
+
+jobs:
+  create-reminder:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Create Reminder
+        uses: agrc/create-reminder-action@v1
