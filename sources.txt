@@ -10,6 +10,7 @@ https://app.lizardbyte.dev/jellyfin-plugin-repo/manifest.json | https://github.c
 https://baeac.xyz/jellyfin/plugins/manifest.json | https://github.com/21513/Jellyfeatured
 https://baywolf-studios.github.io/jellyfin-plugin-repo/manifest.json | https://github.com/baywolf-studios/jellyfin-plugin-repo
 https://baywolf-studios.github.io/jellyfin-plugin-tvheadend-client/repository.json | https://github.com/baywolf-studios/jellyfin-plugin-tvheadend-client
+https://chiappone.github.io/angelfin-plugin/manifest.json | https://github.com/chiappone/angelfin-plugin
 https://codeberg.org/Viperinius/jellyfin-plugins/raw/branch/master/manifest.json | https://github.com/Viperinius/jellyfin-plugin-spotify-import
 https://firestaerter3.github.io/jellyfin-plugin-repo/manifest.json | https://github.com/firestaerter3/jellyfin-plugin-repo
 https://geiserx.github.io/quality-gate/manifest.json | https://github.com/GeiserX/quality-gate
