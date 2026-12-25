@@ -180,6 +180,7 @@ https://raw.githubusercontent.com/neptunehub/audiomuse-ai-plugin/master/manifest
 https://raw.githubusercontent.com/neurekadev/better-posters/master/manifest.json | https://github.com/neurekadev/better-posters
 https://raw.githubusercontent.com/NewsGuyTor/LogoSwap/main/manifest.json | https://github.com/NewsGuyTor/LogoSwap
 https://raw.githubusercontent.com/nikarh/jellyfin-plugin-authelia/main/manifest.json | https://github.com/nikarh/jellyfin-plugin-authelia
+https://raw.githubusercontent.com/ninjapanzer/jellyfin-ytdl-sub-plugin/main/manifest.json | https://github.com/ninjapanzer/jellyfin-ytdl-sub-plugin
 https://raw.githubusercontent.com/Noir1992/jellyfin-trickplay-folder-cleaner/main/manifest.json | https://github.com/Noir1992/jellyfin-trickplay-folder-cleaner
 https://raw.githubusercontent.com/obxidion/Jellyfin-Quality-Overlay/HEAD/manifest.json | https://github.com/obxidion/Jellyfin-Quality-Overlay
 https://raw.githubusercontent.com/obxidion/Live-TV-Builder-Jellyfin-Plugin/HEAD/manifest.json | https://github.com/obxidion/Live-TV-Builder-Jellyfin-Plugin
